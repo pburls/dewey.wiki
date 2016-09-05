@@ -1,0 +1,2 @@
+- Load any type of manifest file from current directory.
+- Add component dependency description to component manifest and allow building of a component and all of its dependencies.
