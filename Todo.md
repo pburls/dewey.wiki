@@ -1,3 +1,4 @@
 - Load any type of manifest file from current directory. DONE
 - Add component dependency description to component manifest and allow building of a component and all of its dependencies. DONE
 - Make msbuild version specific and find the correct msbuild folder.
+- Graphing tool to show dependency tree.
