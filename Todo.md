@@ -2,4 +2,4 @@
 - ~~Add component dependency description to component manifest and allow building of a component and all of its dependencies.~~
 - ~~Make msbuild version specific and find the correct msbuild folder.~~
 - ~~Graphing tool to show dependency tree.~~
-- Add other dependency types. e.g. Queues, Files, Environment Variables.
+- ~~Add other dependency types. e.g. Queues, Files, Environment Variables.~~
